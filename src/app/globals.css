@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary:        #0F1C3F;   /* Deep space navy */
+  --primary-mid:    #1A3A7A;   /* Rich indigo-blue */
+  --accent:         #00C6FF;   /* Electric cyan — AI/tech energy */
+  --accent-alt:     #7B5CFA;   /* Violet purple — innovation */
+  --accent-warm:    #F59E0B;   /* Amber gold — prestige, IIT/IIM heritage */
+  --surface:        #F5F7FF;   /* Cool off-white */
+  --surface-dark:   #0A1428;   /* Near-black for dark sections */
+  --text-primary:   #0F1C3F;
+  --text-muted:     #6B7280;
+  --gradient-hero:  linear-gradient(135deg, #0F1C3F 0%, #1A1040 50%, #0D2247 100%);
+  --gradient-accent: linear-gradient(90deg, #00C6FF, #7B5CFA);
+  --gradient-warm:  linear-gradient(135deg, #F59E0B, #FBBF24);
+}
+
+/* Custom scrollbar: thin, accent-colored thumb */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-alt);
+}
+
+body {
+  background: var(--surface);
+  color: var(--primary);
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Component Classes */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 rounded-full font-semibold text-white bg-gradient-to-r from-accent to-accent-alt hover:shadow-lg hover:shadow-accent/30 transition-all duration-300 hover:-translate-y-0.5 cursor-pointer inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 rounded-full font-semibold border-2 border-white text-white hover:bg-white hover:text-primary transition-all duration-300 cursor-pointer inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-warm {
+    @apply px-6 py-3 rounded-full font-semibold text-primary bg-gradient-to-r from-accent-warm to-yellow-500 hover:shadow-lg hover:shadow-amber-400/30 transition-all duration-300 hover:-translate-y-0.5 cursor-pointer inline-flex items-center justify-center gap-2;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary;
+  }
+
+  .section-label {
+    @apply text-xs font-bold tracking-widest uppercase mb-3;
+  }
+
+  .card-glass {
+    @apply bg-white/5 border border-white/10 backdrop-blur-sm rounded-2xl;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .gradient-text {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .section-padding {
+    @apply py-20 lg:py-28;
+  }
+
+  .mesh-overlay {
+    background-image: repeating-linear-gradient(0deg,rgba(255,255,255,0.03) 0,rgba(255,255,255,0.03) 1px,transparent 1px,transparent 60px), repeating-linear-gradient(90deg,rgba(255,255,255,0.03) 0,rgba(255,255,255,0.03) 1px,transparent 1px,transparent 60px);
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-infinite-scroll {
+  animation: scroll 40s linear infinite;
+}
