@@ -2,7 +2,7 @@
 
 A premium, interactive landing page for **Reducate.ai** — a comprehensive AI-powered EdTech ecosystem built with Next.js, Tailwind CSS, Framer Motion, and TypeScript.
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 - **Core Framework**: [Next.js 14](https://nextjs.org/) (App Router)
 - **UI Library**: [React 18](https://react.dev/)
@@ -11,14 +11,14 @@ A premium, interactive landing page for **Reducate.ai** — a comprehensive AI-p
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
 
-## 🛠️ Key Features
+##  Key Features
 
 - **Interactive Platforms Tab View**: Features custom SVG-driven mockups for Coding Jr, Coding Pro, ItsCredible, and Planto.ai.
 - **Premium Micro-interactions**: Custom scroll-reveal transitions, animated metric counters, gradient shimmers, and spring-based magnetic hover buttons.
 - **Responsive Architecture**: Fluid grid structures designed for a mobile-first and desktop-optimized layout.
 - **Fully Compiled**: Validated with zero compilation errors, Next.js build issues, or TypeScript conflicts.
 
-## ⚙️ Getting Started
+##  Getting Started
 
 Follow these steps to run the landing page locally:
 
